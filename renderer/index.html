@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenClaw 远程助手</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🦞 OpenClaw 远程助手</h1>
+    </div>
+
+    <div class="status-section">
+      <div class="status-indicator">
+        <span class="status-dot" id="statusDot"></span>
+        <span class="status-text" id="statusText">未连接</span>
+      </div>
+    </div>
+
+    <div class="button-section">
+      <button id="connectBtn" class="btn btn-primary">连接到管理端</button>
+      <button id="getInfoBtn" class="btn btn-secondary">获取设备信息</button>
+    </div>
+
+    <div class="info-section" id="infoSection" style="display: none;">
+      <h3>设备信息</h3>
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">学员 ID:</span>
+          <span class="info-value" id="studentId">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">本机 IP:</span>
+          <span class="info-value" id="localIp">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">用户名:</span>
+          <span class="info-value" id="username">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">SSH 端口:</span>
+          <span class="info-value" id="sshPort">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">系统:</span>
+          <span class="info-value" id="system">-</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">OpenClaw:</span>
+          <span class="info-value" id="openclawVersion">-</span>
+        </div>
+      </div>
+
+      <div class="port-section" id="portSection" style="display: none;">
+        <div class="info-item highlight">
+          <span class="info-label">frp 分配端口:</span>
+          <span class="info-value" id="frpPort">-</span>
+        </div>
+        <div class="ssh-command">
+          <div class="command-label">SSH 连接命令:</div>
+          <div class="command-text" id="sshCommand">-</div>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button id="copyInfoBtn" class="btn btn-small">复制全部信息</button>
+        <button id="copySshBtn" class="btn btn-small" style="display: none;">复制 SSH 命令</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

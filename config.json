@@ -1,0 +1,19 @@
+{
+  "server": {
+    "host": "your-server.com",
+    "port": 7000,
+    "token": "your-frp-token"
+  },
+  "student": {
+    "id": "student-test",
+    "name": "测试学员"
+  },
+  "ssh": {
+    "port": 22,
+    "autoStart": false
+  },
+  "ui": {
+    "theme": "light",
+    "language": "zh-CN"
+  }
+}
